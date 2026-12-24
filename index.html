@@ -1,107 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b0b0a">
-  <title>Silas Tyokaha - Personal Website</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f1eee7" />
+  <meta name="description" content="Silas Tyokaha — Software Engineer, Founder and Digital Builder. Learn about my professional background, interests and work." />
+  <meta name="author" content="Silas Tyokaha" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Silas Tyokaha — Software Engineer & Founder" />
+  <meta property="og:description" content="Building technology, creating possibilities and turning ideas into useful digital experiences." />
+  <meta property="og:url" content="https://styokaha.vercel.app" />
+  <title>Silas Tyokaha — Software Engineer & Founder</title>
 
-  <header class="nav">
-    <a class="brand" href="#" aria-label="Back to top">
-      <span class="brand-mark">ST</span>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Silas Tyokaha — back to top">
+      <span class="brand-mark">ST<span>.</span></span>
+      <span class="brand-name">SILAS TYOKAHA</span>
     </a>
-    <nav class="nav-links" aria-label="Primary navigation">
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="primaryNav" aria-label="Primary navigation">
       <a href="#about">About</a>
+      <a href="#background">Background</a>
       <a href="#work">Work</a>
       <a href="#contact">Contact</a>
     </nav>
+
+    <a class="header-cta" href="mailto:9shila@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
-    <section class="hero" id="about">
+    <!-- HERO -->
+    <section class="hero page-shell" aria-labelledby="heroTitle">
       <div class="hero-copy">
-        <h1>Building ideas<br><span>into reality.</span></h1>
-        <p class="intro">Results-driven Full-Stack Web Developer and Software Engineer with 3+ years of hands-on experience in software development, web application engineering, and IT operations. Skilled in designing, developing, and maintaining modern web applications, building responsive user interfaces, developing backend systems, integrating RESTful APIs, and managing database-driven solutions.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="mailto:9shila@gmail.com">Let&apos;s talk <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="#work">Explore work <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow reveal"><span class="status-dot"></span> SOFTWARE ENGINEER <i>·</i> FOUNDER <i>·</i> DIGITAL BUILDER</p>
+
+        <h1 class="hero-title reveal" id="heroTitle">
+          Building technology.<br />
+          <span>Creating possibilities.</span>
+        </h1>
+
+        <p class="hero-intro reveal">
+          I'm <strong>Silas Tyokaha</strong>, a software engineer and founder interested in building practical digital solutions. With 3+ years of hands-on experience across software development and IT operations, I enjoy turning ideas into useful, dependable experiences.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="button button-dark" href="https://styokaha.vercel.app" target="_blank" rel="noopener noreferrer">
+            Explore my portfolio <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-quiet" href="#about">More about me <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero-footnote reveal">
+          <span class="footnote-line"></span>
+          <span>Curiosity-led. Purpose-driven. Always learning.</span>
         </div>
       </div>
 
-      <div class="portrait-wrap" aria-label="portrait area">
-        <div class="portrait">
-          <div class="portrait-grid" aria-hidden="true"></div>
-          <div class="portrait-label">
-            <span>Silas Tyokaha</span>
-            <span>Lagos, NG</span>
+      <div class="hero-visual reveal" aria-label="Personal monogram artwork for Silas Tyokaha">
+        <div class="visual-orbit visual-orbit-one" aria-hidden="true"></div>
+        <div class="visual-orbit visual-orbit-two" aria-hidden="true"></div>
+        <div class="visual-spark spark-top" aria-hidden="true">✳</div>
+        <div class="visual-spark spark-bottom" aria-hidden="true">✳</div>
+        <div class="visual-card">
+          <div class="visual-card-top">
+            <span>PERSONAL PROFILE</span>
+            <span>01 / 01</span>
           </div>
-        </div>
-        <div class="orbit orbit-one" aria-hidden="true"></div>
-        <div class="orbit orbit-two" aria-hidden="true"></div>
-        <span class="spark spark-one" aria-hidden="true">✦</span>
-        <span class="spark spark-two" aria-hidden="true">✦</span>
-      </div>
-    </section>
-
-    <section class="ticker" aria-label="Areas of interest">
-      <div class="ticker-track">
-        <span>Digital experiences</span><b>✦</b>
-        <span>Creative development</span><b>✦</b>
-        <span>Product design</span><b>✦</b>
-        <span>Digital experiences</span><b>✦</b>
-        <span>Creative development</span><b>✦</b>
-        <span>Product design</span><b>✦</b>
-      </div>
-    </section>
-
-    <section class="work" id="work">
-      <a class="project-card" href="https://styokaha.vercel.app" target="_blank" rel="noopener noreferrer">
-        <div class="project-preview">
-          <div class="preview-window">
-            <div class="preview-bar"><i></i><i></i><i></i></div>
-            <div class="preview-content">
-              <span> My Personal Portfolio</span>
-              <strong>ST</strong>
+          <div class="monogram-wrap">
+            <span class="monogram">ST<span>.</span></span>
+            <span class="monogram-caption">Ideas into impact</span>
+          </div>
+          <div class="visual-card-bottom">
+            <div>
+              <span class="micro-label">CURRENTLY</span>
+              <strong>Founder, AllPilar Solutions</strong>
             </div>
+            <a href="https://allpilar.xyz" target="_blank" rel="noopener noreferrer" aria-label="Visit AllPilar Solutions">↗</a>
           </div>
         </div>
-        <div class="project-meta">
-          <div>
-            <p>Featured portfolio</p>
-          </div>
-          <span class="project-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
+        <span class="visual-index">ST — PERSONAL WEBSITE</span>
+      </div>
     </section>
 
-    <section class="contact" id="contact">
-      <p class="eyebrow">Start a conversation</p>
-      <h2>Have an idea?<br><span>Let&apos;s make it happen.</span></h2>
-      <a class="email-link" href="mailto:9shila@gmail.com">9shila@gmail.com <span aria-hidden="true">↗</span></a>
+    <!-- TICKER -->
+    <section class="ticker" aria-label="Professional interests">
+      <p class="sr-only">Software engineering, digital products, IT operations, problem solving and entrepreneurship.</p>
+      <div class="ticker-track" aria-hidden="true">
+        <div class="ticker-group">
+          <span>Software engineering</span><b>✳</b><span>Digital products</span><b>✳</b><span>IT operations</span><b>✳</b><span>Problem solving</span><b>✳</b><span>Entrepreneurship</span><b>✳</b>
+        </div>
+        <div class="ticker-group">
+          <span>Software engineering</span><b>✳</b><span>Digital products</span><b>✳</b><span>IT operations</span><b>✳</b><span>Problem solving</span><b>✳</b><span>Entrepreneurship</span><b>✳</b>
+        </div>
+      </div>
+    </section>
 
-      <div class="social-links">
-        <a href="https://x.com/stain4u" target="_blank" rel="noopener noreferrer">X <span>↗</span></a>
-        <a href="https://facebook.com/styokaha" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a>
-        <a href="https://github.com/silastk" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
-        <a href="https://linkedin.com/in/silassdev" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+    <!-- ABOUT -->
+    <section class="section page-shell about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="section-kicker reveal"><span>01</span><span>ABOUT ME</span></div>
+
+      <div class="about-layout">
+        <div class="about-heading reveal">
+          <p class="section-overline">A little context</p>
+          <h2 id="aboutTitle">Curiosity drives the work. <span>Purpose defines the outcome.</span></h2>
+        </div>
+
+        <div class="about-copy reveal">
+          <p>
+            My work is driven by curiosity, continuous learning and a genuine interest in how technology can improve the way people work and interact with the world.
+          </p>
+          <p>
+            Over the past three years, I have built practical experience in software development, web application engineering and IT operations. I enjoy understanding a problem, simplifying its moving parts and shaping a solution that people can depend on.
+          </p>
+          <p>
+            Beyond engineering, I lead <a href="https://allpilar.xyz" target="_blank" rel="noopener noreferrer">AllPilar Solutions</a>, where I explore useful technology solutions and opportunities to bring innovation into everyday business operations.
+          </p>
+          <a class="inline-link" href="https://styokaha.vercel.app" target="_blank" rel="noopener noreferrer">Discover my professional work <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="principles-grid">
+        <article class="principle-card reveal">
+          <span class="principle-number">01 /</span>
+          <div class="principle-icon" aria-hidden="true">✳</div>
+          <h3>Curiosity</h3>
+          <p>Stay open, ask better questions and keep exploring how things can work better.</p>
+        </article>
+        <article class="principle-card reveal">
+          <span class="principle-number">02 /</span>
+          <div class="principle-icon" aria-hidden="true">◎</div>
+          <h3>Purpose</h3>
+          <p>Focus on the real problem and build with usefulness, clarity and intention.</p>
+        </article>
+        <article class="principle-card reveal">
+          <span class="principle-number">03 /</span>
+          <div class="principle-icon" aria-hidden="true">↗</div>
+          <h3>Growth</h3>
+          <p>Learn through practice, take responsibility and improve with every experience.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SNAPSHOT -->
+    <section class="snapshot-section" id="background" aria-labelledby="snapshotTitle">
+      <div class="page-shell snapshot-inner">
+        <div class="section-kicker section-kicker-light reveal"><span>02</span><span>PROFESSIONAL SNAPSHOT</span></div>
+        <div class="snapshot-heading reveal">
+          <h2 id="snapshotTitle">The experience behind <span>the work.</span></h2>
+          <p>A quick view of my professional direction, education and the work I continue to grow into.</p>
+        </div>
+
+        <div class="snapshot-grid">
+          <article class="snapshot-item reveal">
+            <span class="snapshot-index">01</span>
+            <strong class="snapshot-value">3<span>+</span></strong>
+            <h3>Years of experience</h3>
+            <p>Hands-on experience across software development and IT operations.</p>
+          </article>
+          <article class="snapshot-item reveal">
+            <span class="snapshot-index">02</span>
+            <strong class="snapshot-word">Founder</strong>
+            <h3>AllPilar Solutions</h3>
+            <p>Building a technology-focused business around useful digital solutions.</p>
+          </article>
+          <article class="snapshot-item reveal">
+            <span class="snapshot-index">03</span>
+            <strong class="snapshot-word">ND</strong>
+            <h3>Computer Engineering</h3>
+            <p>National Diploma, Benue State Polytechnic, Ugbokolo.</p>
+          </article>
+          <article class="snapshot-item reveal">
+            <span class="snapshot-index">04</span>
+            <strong class="snapshot-word">HND</strong>
+            <h3>Telecommunications Technology</h3>
+            <p>Higher National Diploma, Benue State Polytechnic, Ugbokolo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section page-shell work-section" id="work" aria-labelledby="workTitle">
+      <div class="section-kicker reveal"><span>03</span><span>SELECTED WORK & DIGITAL PRESENCE</span></div>
+
+      <div class="work-heading reveal">
+        <div>
+          <p class="section-overline">A glimpse into my work</p>
+          <h2 id="workTitle">Things I'm building.<br /><span>Ideas I'm exploring.</span></h2>
+        </div>
+        <p>This page is an introduction. Visit my portfolio for a closer look at projects, experiments and professional work.</p>
+      </div>
+
+      <div class="work-grid">
+        <a class="work-card work-card-portfolio reveal" href="https://styokaha.vercel.app" target="_blank" rel="noopener noreferrer">
+          <div class="work-art portfolio-art">
+            <div class="browser-frame">
+              <div class="browser-top"><span></span><span></span><span></span><small>styokaha.vercel.app</small></div>
+              <div class="browser-body">
+                <div class="browser-copy">
+                  <small>PERSONAL PORTFOLIO</small>
+                  <strong>Selected<br />work<span>.</span></strong>
+                  <i></i><i></i><i></i>
+                </div>
+                <div class="browser-shape">ST</div>
+              </div>
+            </div>
+            <span class="art-caption">01 — PROFESSIONAL PROFILE</span>
+          </div>
+          <div class="work-card-meta">
+            <div><span class="card-category">PERSONAL PORTFOLIO</span><h3>Explore my work</h3><p>Projects, professional experience and things I've built.</p></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+
+        <a class="work-card work-card-business reveal" href="https://allpilar.xyz" target="_blank" rel="noopener noreferrer">
+          <div class="work-art business-art">
+            <div class="business-art-top"><span>ALLPILAR</span><span>INDEPENDENT THINKING / DIGITAL BUILDING</span></div>
+            <div class="business-art-center"><span>AP</span><b>Building<br />what's next<span>.</span></b></div>
+            <div class="business-art-bottom"><span>TECHNOLOGY</span><span>CREATIVITY</span><span>EXECUTION</span></div>
+            <span class="art-caption">02 — BUSINESS & INITIATIVE</span>
+          </div>
+          <div class="work-card-meta">
+            <div><span class="card-category">ALLPILAR SOLUTIONS</span><h3>Building with purpose</h3><p>A technology-focused business creating practical digital solutions.</p></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="work-footer reveal">
+        <span>More detailed projects live on my portfolio.</span>
+        <a class="inline-link" href="https://styokaha.vercel.app" target="_blank" rel="noopener noreferrer">View portfolio <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="journey-section" aria-labelledby="journeyTitle">
+      <div class="page-shell journey-inner">
+        <div class="section-kicker reveal"><span>04</span><span>BACKGROUND & JOURNEY</span></div>
+        <div class="journey-heading reveal">
+          <h2 id="journeyTitle">A path shaped by <span>learning and building.</span></h2>
+          <p>My background brings together formal education, practical experience and an ongoing commitment to learning.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-label">EDUCATION</div>
+            <div class="timeline-content"><h3>Computer Engineering</h3><p>National Diploma (ND) · Benue State Polytechnic, Ugbokolo</p></div>
+            <span class="timeline-note">FOUNDATION</span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-label">EDUCATION</div>
+            <div class="timeline-content"><h3>Telecommunications Technology</h3><p>Higher National Diploma (HND) · Benue State Polytechnic, Ugbokolo</p></div>
+            <span class="timeline-note">FURTHER STUDY</span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-label">ADDITIONAL TRAINING</div>
+            <div class="timeline-content"><h3>Xaltius Academy</h3><p>Additional professional training and continued learning.</p></div>
+            <span class="timeline-note">LEARNING</span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-label">PROFESSIONAL EXPERIENCE</div>
+            <div class="timeline-content"><h3>Software Development & IT Operations</h3><p>Building practical experience through software projects, web development and technical operations.</p></div>
+            <span class="timeline-note">PRACTICE</span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-label">ENTREPRENEURSHIP</div>
+            <div class="timeline-content"><h3>AllPilar Solutions</h3><p>Founder, developing a technology-focused business and exploring useful digital solutions.</p></div>
+            <span class="timeline-note">BUILDING</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section page-shell" id="contact" aria-labelledby="contactTitle">
+      <div class="section-kicker reveal"><span>05</span><span>LET'S CONNECT</span></div>
+      <div class="contact-main reveal">
+        <p class="section-overline">Start a conversation</p>
+        <h2 id="contactTitle">Have something meaningful in mind? <span>Let's talk.</span></h2>
+        <p class="contact-description">For professional opportunities, collaborations or a thoughtful conversation, you can reach me through email or connect on social platforms.</p>
+        <a class="email-link" href="mailto:9shila@gmail.com">9shila@gmail.com <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="social-links reveal" aria-label="Social links">
+        <a href="https://x.com/stain4u" target="_blank" rel="noopener noreferrer"><span>X</span><b aria-hidden="true">↗</b></a>
+        <a href="https://facebook.com/styokaha" target="_blank" rel="noopener noreferrer"><span>Facebook</span><b aria-hidden="true">↗</b></a>
+        <a href="https://github.com/silastk" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b aria-hidden="true">↗</b></a>
+        <a href="https://linkedin.com/in/silassdev" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b aria-hidden="true">↗</b></a>
+        <a href="https://styokaha.vercel.app" target="_blank" rel="noopener noreferrer"><span>Portfolio</span><b aria-hidden="true">↗</b></a>
+        <a href="https://allpilar.xyz" target="_blank" rel="noopener noreferrer"><span>AllPilar</span><b aria-hidden="true">↗</b></a>
       </div>
     </section>
   </main>
 
-  <footer>
-    <span>© <span id="year"></span> Silas</span>
-    <a href="#">Back to top ↑</a>
+  <footer class="site-footer page-shell">
+    <a class="footer-brand" href="#top">ST<span>.</span></a>
+    <p>Designed with purpose. © <span id="year"></span> Silas Tyokaha.</p>
+    <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
