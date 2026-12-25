@@ -1,18 +1,18 @@
 
+document.documentElement.classList.add("js");
+
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Dynamic copyright year
   const yearElement = document.getElementById("year");
 
   if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
   }
 
-  // 2. Sticky navigation
-  const nav = document.querySelector(".nav");
+  const header = document.querySelector(".site-header");
 
   const handleScroll = () => {
-    if (nav) {
-      nav.classList.toggle("scrolled", window.scrollY > 40);
+    if (header) {
+      header.classList.toggle("is-scrolled", window.scrollY > 40);
     }
   };
 
@@ -22,30 +22,26 @@ document.addEventListener("DOMContentLoaded", () => {
 
   handleScroll();
 
-  // 3. Mobile navigation
   const menuToggle = document.querySelector(".menu-toggle");
   const navLinks = document.querySelector(".nav-links");
 
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("active");
+      const isOpen = navLinks.classList.toggle("is-open");
 
-      menuToggle.classList.toggle("active", isOpen);
       menuToggle.setAttribute("aria-expanded", String(isOpen));
       document.body.classList.toggle("menu-open", isOpen);
     });
 
     navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
-        menuToggle.classList.remove("active");
+        navLinks.classList.remove("is-open");
         menuToggle.setAttribute("aria-expanded", "false");
         document.body.classList.remove("menu-open");
       });
     });
   }
 
-  // 4. Scroll reveal animations
   const revealElements = document.querySelectorAll(".reveal");
 
   const prefersReducedMotion = window.matchMedia(
@@ -54,14 +50,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (prefersReducedMotion || !("IntersectionObserver" in window)) {
     revealElements.forEach((element) => {
-      element.classList.add("visible");
+      element.classList.add("is-visible");
     });
   } else {
     const revealObserver = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
+            entry.target.classList.add("is-visible");
             observer.unobserve(entry.target);
           }
         });
@@ -77,14 +73,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 5. Active navigation links
-  const sections = document.querySelectorAll(
-    "main section[id]"
-  );
-
-  const navigationLinks = document.querySelectorAll(
-    ".nav-links a"
-  );
+  const sections = document.querySelectorAll("main section[id]");
+  const navigationLinks = document.querySelectorAll(".nav-links a");
 
   if ("IntersectionObserver" in window) {
     const sectionObserver = new IntersectionObserver(
@@ -97,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
               const isActive =
                 link.getAttribute("href") === `#${currentId}`;
 
-              link.classList.toggle("active", isActive);
+              link.classList.toggle("is-active", isActive);
 
               if (isActive) {
                 link.setAttribute("aria-current", "location");
@@ -119,10 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 6. Reading progress indicator
-  const progressBar = document.querySelector(
-    ".scroll-progress"
-  );
+  const progressBar = document.querySelector(".scroll-progress span");
 
   const updateProgress = () => {
     if (!progressBar) return;
@@ -144,11 +131,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateProgress();
 
-  // 7. Close mobile menu when Escape is pressed
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && navLinks && menuToggle) {
-      navLinks.classList.remove("active");
-      menuToggle.classList.remove("active");
+      navLinks.classList.remove("is-open");
       menuToggle.setAttribute("aria-expanded", "false");
       document.body.classList.remove("menu-open");
     }
